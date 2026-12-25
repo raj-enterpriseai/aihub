@@ -273,6 +273,23 @@
       </section>
     </main>
 
+    <dialog class="use-case-dialog" id="use-case-dialog" aria-labelledby="dialog-title">
+      <button class="dialog-close" type="button" aria-label="Close use case details">×</button>
+      <p class="dialog-kicker" id="dialog-category"></p>
+      <h2 id="dialog-title"></h2>
+      <p id="dialog-description"></p>
+      <div class="sow-upload" id="sow-upload" hidden>
+        <label for="sow-file">Upload SOW PDF</label>
+        <input id="sow-file" type="file" accept="application/pdf,.pdf" />
+        <p class="upload-status" id="sow-status" role="status" aria-live="polite"></p>
+        <div class="sow-outline" id="sow-outline" hidden>
+          <h3>Document outline</h3>
+          <div id="sow-outline-content"></div>
+        </div>
+      </div>
+      <button class="dialog-action" type="button">Close <span aria-hidden="true">×</span></button>
+    </dialog>
+
     <script src="script.js"></script>
   </body>
 </html>
