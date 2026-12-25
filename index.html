@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Discover approved Enterprise AI use cases." />
+    <title>Enterprise AI Hub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="AI Hub home">
+        <span class="brand-mark" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </span>
+        <span>AI <strong>Hub</strong></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a class="active" href="#">Use cases</a>
+        <a href="#">Tools</a>
+        <a href="#">Governance</a>
+        <a href="#">Learning</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <button class="icon-button" type="button" aria-label="Search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg>
+        </button>
+        <button class="feedback-button" type="button">Share feedback</button>
+        <button class="avatar" type="button" aria-label="Open profile">AK</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-pattern" aria-hidden="true">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="orbit orbit-three"></div>
+          <span class="spark spark-one"></span>
+          <span class="spark spark-two"></span>
+          <span class="spark spark-three"></span>
+        </div>
+        <div class="hero-content">
+          <p class="eyebrow">ENTERPRISE AI</p>
+          <h1>Put AI to work where it matters</h1>
+          <p class="hero-copy">Explore secure, approved use cases designed to help every team work smarter.</p>
+          <div class="hero-search">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg>
+            <input id="search-input" type="search" placeholder="Search use cases" aria-label="Search use cases" />
+            <kbd>⌘ K</kbd>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">EXPLORE BY TEAM</p>
+            <h2>Popular use cases</h2>
+          </div>
+          <button class="view-all" type="button">View all use cases <span aria-hidden="true">→</span></button>
+        </div>
+
+        <div class="filter-row" aria-label="Filter use cases">
+          <button class="filter active" type="button" data-filter="all">All use cases</button>
+          <button class="filter" type="button" data-filter="customers">Customer operations</button>
+          <button class="filter" type="button" data-filter="employees">Employee experience</button>
+          <button class="filter" type="button" data-filter="engineering">Engineering</button>
+          <button class="filter" type="button" data-filter="go-to-market">Go-to-market</button>
+          <button class="filter" type="button" data-filter="operations">Operations</button>
+        </div>
+
+        <div class="use-case-grid" id="use-case-grid">
+          <article class="use-case-card" data-category="operations" data-search="accounts payable ap invoice email attachments teams intake ocr erp archive exceptions">
+            <div class="card-top">
+              <div class="card-icon blue">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM15 3v5h5M9 12h7M9 16h7M9 8h2"></path></svg>
+              </div>
+              <span class="card-arrow" aria-hidden="true">↗</span>
+            </div>
+            <span class="tag">Accounts Payable</span>
+            <h3>Invoice Processing Assistant</h3>
+            <p>Automate invoice intake from email and Teams, OCR and validate documents with GPT, post to ERP, archive, and manage exceptions.</p>
+            <div class="card-footer">
+              <span><i class="status-dot"></i> Ready to use</span>
+              <span>AP</span>
+            </div>
+          </article>
+
+          <article class="use-case-card" data-category="operations" data-search="expense processing receipt capture expense report policy duplicate check approval reimbursement">
+            <div class="card-top">
+              <div class="card-icon coral">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10v18H7zM10 7h4M10 11h4M10 15h4M10 19h4"></path></svg>
+              </div>
+              <span class="card-arrow" aria-hidden="true">↗</span>
+            </div>
+            <span class="tag">Expense Management</span>
+            <h3>Expense Processing Agent</h3>
+            <p>Capture receipts and expense reports, check policy and duplicates, route approvals, and automate reimbursements.</p>
+            <div class="card-footer">
+              <span><i class="status-dot"></i> Ready to use</span>
+              <span>EXP</span>
+            </div>
+          </article>
+
+          <article class="use-case-card" data-category="operations" data-search="ai sow review statement of work document ai llm pdf word billing schedule deliverables resource roles dates project workspace erp billing">
+            <div class="card-top">
+              <div class="card-icon blue">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM15 3v5h5M9 12h7M9 16h7M9 8h2"></path><path d="m9 16 2 2 4-5"></path></svg>
+              </div>
+              <span class="card-arrow" aria-hidden="true">↗</span>
+            </div>
+            <span class="tag">Project Operations</span>
+            <h3>AI SOW Review</h3>
+            <p>Parse signed SOWs to extract commercial terms, deliverables, roles, dates, and billing schedules for project and ERP setup.</p>
+            <div class="card-footer">
+              <span><i class="status-dot"></i> In pilot</span>
+              <span>SOW</span>
+            </div>
+          </article>
+
+          <article class="use-case-card" data-category="go-to-market" data-search="monat market partner churn retention ai next best action sales activity engagement direct selling distributor network">
+            <div class="card-top">
+              <div class="card-icon rose">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"></path><path d="m4 10 6-6 6 9 6-6"></path></svg>
+              </div>
+              <span class="card-arrow" aria-hidden="true">↗</span>
+            </div>
+            <span class="tag">MONAT Reference · Market Partners</span>
+            <h3>Market Partner Churn AI</h3>
+            <p>Predict Market Partner churn risk, identify disengagement signals, and recommend timely outreach and retention actions for direct-selling teams.</p>
+            <div class="card-footer">
+              <span><i class="status-dot"></i> Proposed</span>
+              <span>MONAT</span>
+            </div>
+          </article>
+
+          <article class="use-case-card" data-category="operations" data-search="payments payment proposals cost bank api real time ach rtp wire reconciliation confirmation">
+            <div class="card-top">
+              <div class="card-icon green">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"></rect><path d="M3 10h18M7 15h3M16 15h2"></path></svg>
+              </div>
+              <span class="card-arrow" aria-hidden="true">↗</span>
+            </div>
+            <span class="tag">Payments</span>
+            <h3>Payment Optimization Agent</h3>
+            <p>Create payment proposals, choose the cost-effective method, execute through bank APIs, and reconcile confirmations.</p>
+            <div class="card-footer">
+              <span><i class="status-dot"></i> In pilot</span>
+              <span>PAY</span>
+            </div>
+          </article>
+
+          <article class="use-case-card" data-category="operations" data-search="lending funding financing line of credit supplier financing asset financing working capital approval funding">
+            <div class="card-top">
+              <div class="card-icon amber">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10h18M5 10v8M9 10v8M15 10v8M19 10v8M12 4l8 4H4zM3 20h18"></path></svg>
+              </div>
+              <span class="card-arrow" aria-hidden="true">↗</span>
+            </div>
+            <span class="tag">Lending & Funding</span>
+            <h3>Funding Request Assistant</h3>
+            <p>Support short-term financing, credit lines, supplier or asset financing, and working capital requests with fast approvals.</p>
+            <div class="card-footer">
+              <span><i class="status-dot"></i> In pilot</span>
+              <span>FIN</span>
+            </div>
+          </article>
+
+          <article class="use-case-card" data-category="operations" data-search="virtual ai employee omni agent finance 24 7 multilingual policy compliant teams sap n8n power bi">
+            <div class="card-top">
+              <div class="card-icon violet">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="3"></rect><path d="M12 3v4M12 17v4M3 12h4M17 12h4M9 11h.01M15 11h.01M9.5 15c1.5 1 3.5 1 5 0"></path></svg>
+              </div>
+              <span class="card-arrow" aria-hidden="true">↗</span>
+            </div>
+            <span class="tag">Virtual AI Employee</span>
+            <h3>Omni Finance Agent</h3>
+            <p>Deploy always-on, multilingual virtual employees for repeatable finance tasks across Teams, SAP, ERP, and analytics tools.</p>
+            <div class="card-footer">
+              <span><i class="status-dot"></i> Available</span>
+              <span>OMNI</span>
+            </div>
+          </article>
+
+          <article class="use-case-card" data-category="employees" data-search="enterprise search knowledge research onboarding documents">
+            <div class="card-top">
+              <div class="card-icon violet">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="5.5"></circle><path d="m14 14 5 5M7.5 9.5h5M10 7v5"></path></svg>
+              </div>
+              <span class="card-arrow" aria-hidden="true">↗</span>
+            </div>
+            <span class="tag">Employee experience</span>
+            <h3>Enterprise Search</h3>
+            <p>Find trusted answers across company documents, policies, systems, and team knowledge.</p>
+            <div class="card-footer">
+              <span><i class="status-dot"></i> Ready to use</span>
+              <span>IT</span>
+            </div>
+          </article>
+
+          <article class="use-case-card" data-category="engineering" data-search="code copilot developer engineering software coding review">
+            <div class="card-top">
+              <div class="card-icon green">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"></path></svg>
+              </div>
+              <span class="card-arrow" aria-hidden="true">↗</span>
+            </div>
+            <span class="tag">Engineering</span>
+            <h3>Developer Copilot</h3>
+            <p>Accelerate code creation, testing, and reviews while keeping engineering standards intact.</p>
+            <div class="card-footer">
+              <span><i class="status-dot"></i> In pilot</span>
+              <span>ENG</span>
+            </div>
+          </article>
+
+          <article class="use-case-card" data-category="go-to-market" data-search="sales marketing content proposal campaign account research">
+            <div class="card-top">
+              <div class="card-icon amber">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"></path><path d="m4 10 6-6 6 9 6-6"></path></svg>
+              </div>
+              <span class="card-arrow" aria-hidden="true">↗</span>
+            </div>
+            <span class="tag">Go-to-market</span>
+            <h3>Sales Content Studio</h3>
+            <p>Create tailored outreach and proposal content from approved brand and product sources.</p>
+            <div class="card-footer">
+              <span><i class="status-dot"></i> Ready to use</span>
+              <span>REV</span>
+            </div>
+          </article>
+
+          <article class="use-case-card" data-category="employees" data-search="human resources hr people onboarding policy benefits">
+            <div class="card-top">
+              <div class="card-icon coral">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"></circle><path d="M3 20c.5-4 2.5-6 6-6s5.5 2 6 6M16 7.5a3 3 0 0 1 0 5.9M16.5 15c2.5.4 4 2 4.5 5"></path></svg>
+              </div>
+              <span class="card-arrow" aria-hidden="true">↗</span>
+            </div>
+            <span class="tag">Employee experience</span>
+            <h3>People Assistant</h3>
+            <p>Give employees instant, policy-aware guidance for HR questions and everyday workflows.</p>
+            <div class="card-footer">
+              <span><i class="status-dot"></i> Ready to use</span>
+              <span>HR</span>
+            </div>
+          </article>
+
+          <article class="use-case-card" data-category="customers" data-search="workflow document automation operations finance contract summarization">
+            <div class="card-top">
+              <div class="card-icon rose">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM15 3v5h5M9 12h7M9 16h7M9 8h2"></path></svg>
+              </div>
+              <span class="card-arrow" aria-hidden="true">↗</span>
+            </div>
+            <span class="tag">Operations</span>
+            <h3>Document Intelligence</h3>
+            <p>Summarize, classify, and extract key details from contracts and operational documents.</p>
+            <div class="card-footer">
+              <span><i class="status-dot"></i> In pilot</span>
+              <span>OPS</span>
+            </div>
+          </article>
+        </div>
+
+        <p class="empty-state" id="empty-state" hidden>No use cases match your search.</p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
