@@ -99,6 +99,15 @@ cards.forEach((card) => {
   const title = card.querySelector("h3")?.textContent.trim();
   const category = card.querySelector(".tag")?.textContent.trim();
   const description = card.querySelector("p")?.textContent.trim();
+  const industry = card.dataset.industry;
+  const company = card.dataset.company;
+
+  const metadata = document.createElement("div");
+  metadata.className = "industry-company";
+  metadata.innerHTML =
+    `<span><strong>Industry</strong>${industry}</span>` +
+    `<span><strong>Company</strong>${company}</span>`;
+  footer?.before(metadata);
 
   if (code) code.classList.add("card-code");
 
